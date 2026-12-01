@@ -1,1 +1,1 @@
-# vrc-world-textures
+# Image archive
